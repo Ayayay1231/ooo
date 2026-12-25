@@ -1,2 +1,1 @@
-TEST ISUS 
-NAROK
+ทุงทุงทุง
