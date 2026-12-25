@@ -16,7 +16,7 @@ public class Admin extends User{
     }
     public String getInfo(boolean full){
        if(full){
-           return   super.getInfo() + " " + LocalDate.now();
+           return   this.getInfo() + " " + LocalDate.now();
        }else {
            return "Name: " + this.name;
        }
